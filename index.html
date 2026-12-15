@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feba J Allwin | AI, Cloud Security & Software Engineering Portfolio</title>
+  <meta name="description" content="Executive portfolio of Feba J Allwin — Aspiring AI & Cloud Security Engineer, B.Tech IT Pre-Final Year, Cybersecurity Intern at Thiranex." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#061020',
+              900: '#0A192F',
+              800: '#0F2342',
+              700: '#16315B',
+            },
+            pearl: '#F8FAFC',
+            baby: {
+              300: '#7DD3FC',
+              400: '#38BDF8',
+            },
+            champagne: {
+              300: '#FDE68A',
+              400: '#E5C158',
+              500: '#D4AF37',
+              600: '#B8941F',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          boxShadow: {
+            'gold-glow': '0 0 25px -5px rgba(212, 175, 55, 0.25)',
+            'blue-glow': '0 0 30px -5px rgba(125, 211, 252, 0.2)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Executive Dark Feminine & Glassmorphism Styling */
+    body {
+      background-color: #0A192F;
+      color: #F8FAFC;
+      overflow-x: hidden;
+    }
+
+    .bg-grid-pattern {
+      background-image: 
+        radial-gradient(circle at 15% 15%, rgba(125, 211, 252, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 85% 25%, rgba(212, 175, 55, 0.07) 0%, transparent 45%),
+        linear-gradient(rgba(125, 211, 252, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(125, 211, 252, 0.03) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+    }
+
+    .glass-card {
+      background: rgba(15, 35, 66, 0.62);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(125, 211, 252, 0.14);
+      transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .glass-card:hover {
+      border-color: rgba(212, 175, 55, 0.45);
+      transform: translateY(-4px);
+      box-shadow: 0 18px 36px -12px rgba(2, 8, 23, 0.7), 0 0 20px -6px rgba(212, 175, 55, 0.18);
+    }
+
+    .glass-nav {
+      background: rgba(10, 25, 47, 0.82);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.18);
+    }
+
+    .text-gradient-gold {
+      background: linear-gradient(135deg, #F8FAFC 15%, #7DD3FC 55%, #D4AF37 95%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .btn-champagne {
+      background: linear-gradient(135deg, #D4AF37 0%, #E5C158 50%, #D4AF37 100%);
+      color: #061020;
+      transition: all 0.25s ease;
+    }
+
+    .btn-champagne:hover {
+      filter: brightness(1.08);
+      transform: translateY(-1px);
+      box-shadow: 0 8px 24px -4px rgba(212, 175, 55, 0.4);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #061020;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #16315B;
+      border-radius: 9999px;
+      border: 1px solid rgba(212, 175, 55, 0.3);
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #D4AF37;
+    }
+
+    @keyframes pulse-slow {
+      0%, 100% { opacity: 0.9; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(1.18); }
+    }
+    .animate-pulse-dot {
+      animation: pulse-slow 2.2s infinite ease-in-out;
+    }
+  </style>
+</head>
+<body class="bg-navy-900 text-pearl font-sans antialiased bg-grid-pattern selection:bg-champagne-500 selection:text-navy-950">
+
+  <!-- Sticky Glass Navigation -->
+  <header class="fixed top-0 inset-x-0 z-40 glass-nav">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <!-- Brand Monogram -->
+      <a href="#top" class="flex items-center gap-3 group">
+        <div class="w-9 h-9 rounded-xl bg-navy-800 border border-champagne-500/50 flex items-center justify-center font-display font-bold text-sm text-champagne-400 group-hover:border-baby-300 transition">
+          FA
+        </div>
+        <div class="flex flex-col">
+          <span class="font-display font-bold text-sm sm:text-base tracking-tight text-pearl">Feba J Allwin</span>
+          <span class="font-mono text-[10px] uppercase tracking-widest text-baby-300/80 hidden sm:inline">Security &amp; SWE</span>
+        </div>
+      </a>
+
+      <!-- Desktop Links -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#competencies" class="hover:text-baby-300 transition">Competencies</a>
+        <a href="#experience" class="hover:text-baby-300 transition">Experience</a>
+        <a href="#projects" class="hover:text-baby-300 transition">Projects</a>
+        <a href="#credentials" class="hover:text-baby-300 transition">Education &amp; Certs</a>
+        <a href="#contact" class="hover:text-champagne-400 transition">Contact</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="flex items-center gap-2.5">
+        <button onclick="openResumeModal()" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold border border-baby-300/30 bg-navy-800/80 text-baby-300 hover:border-champagne-500/60 hover:text-champagne-300 transition">
+          <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+          <span>Executive Summary</span>
+        </button>
+        <a href="#contact" class="btn-champagne inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold shadow-sm">
+          <span>Hire / Connect</span>
+          <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+        </a>
+        <!-- Mobile Menu Toggle -->
+        <button id="mobileMenuBtn" onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="md:hidden p-2 rounded-xl bg-navy-800 border border-baby-300/20 text-pearl">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Nav -->
+    <div id="mobileMenu" class="hidden md:hidden bg-navy-900/95 border-b border-champagne-500/20 px-4 py-4 space-y-2">
+      <a href="#competencies" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-lg text-sm text-slate-200 hover:bg-navy-800">Core Competencies</a>
+      <a href="#experience" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-lg text-sm text-slate-200 hover:bg-navy-800">Internship Experience</a>
+      <a href="#projects" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-lg text-sm text-slate-200 hover:bg-navy-800">Security &amp; SWE Projects</a>
+      <a href="#credentials" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-lg text-sm text-slate-200 hover:bg-navy-800">Education &amp; Certifications</a>
+      <button onclick="toggleMobileMenu(); openResumeModal();" class="w-full text-left py-2 px-3 rounded-lg text-sm text-champagne-400 font-medium hover:bg-navy-800">
+        View Executive Summary / Resume Brief
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="top" class="pt-24 sm:pt-28">
+
+    <!-- 1. HERO SECTION -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-16 sm:pb-24">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <!-- Left Column: Executive Pitch -->
+        <div class="lg:col-span-8 space-y-6">
+          <!-- Status Pill -->
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-navy-800/90 border border-champagne-500/40 shadow-gold-glow">
+            <span class="w-2 h-2 rounded-full bg-champagne-400 animate-pulse-dot"></span>
+            <span class="font-mono text-xs sm:text-[13px] font-medium text-champagne-300 tracking-wide">
+              Open to Summer 2027 Internships • Cybersecurity, Cloud Security &amp; SWE
+            </span>
+          </div>
+
+          <!-- Name & Headline -->
+          <div class="space-y-3">
+            <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.12]">
+              <span class="text-pearl">Feba J </span>
+              <span class="text-gradient-gold">Allwin</span>
+            </h1>
+            <p class="font-display text-lg sm:text-xl font-semibold text-baby-300 leading-snug">
+              Aspiring AI &amp; Cloud Security Engineer <span class="text-champagne-400 mx-1">|</span> Cybersecurity Intern @ Thiranex <span class="text-champagne-400 mx-1">|</span> B.Tech IT Pre-Final Year
+            </p>
+          </div>
+
+          <!-- Summary -->
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+            Pre-final year B.Tech Information Technology student at <span class="text-pearl font-medium">St. Peter's Engineering College</span> (Expected Graduation: <span class="text-baby-300 font-medium">May 2028</span>) dedicated to securing modern cloud infrastructure and engineering intelligent, resilient software systems.
+          </p>
+
+          <!-- Primary CTA Row -->
+          <div class="flex flex-wrap items-center gap-3.5 pt-2">
+            <a href="#projects" class="btn-champagne inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-display font-bold text-sm shadow-md">
+              <i data-lucide="shield-check" class="w-4 h-4"></i>
+              <span>Explore Security Projects</span>
+            </a>
+
+            <a href="https://github.com/febajallwin-arch" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-navy-800/90 border border-baby-300/30 text-pearl hover:border-baby-300 hover:bg-navy-700/70 font-medium text-sm transition">
+              <i data-lucide="github" class="w-4 h-4 text-baby-300"></i>
+              <span>GitHub Profile</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/feba-j-allwin/" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-navy-800/90 border border-champagne-500/35 text-pearl hover:border-champagne-400 hover:bg-navy-700/70 font-medium text-sm transition">
+              <i data-lucide="linkedin" class="w-4 h-4 text-champagne-400"></i>
+              <span>LinkedIn Profile</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Security Posture & Telemetry Card -->
+        <div class="lg:col-span-4">
+          <div class="glass-card rounded-2xl p-6 border-champagne-500/30 relative overflow-hidden">
+            <div class="absolute -top-12 -right-12 w-36 h-36 rounded-full bg-champagne-500/10 blur-2xl pointer-events-none"></div>
+            <div class="absolute -bottom-12 -left-12 w-36 h-36 rounded-full bg-baby-300/10 blur-2xl pointer-events-none"></div>
+
+            <!-- Terminal Header -->
+            <div class="flex items-center justify-between pb-4 mb-4 border-b border-baby-300/15">
+              <div class="flex items-center gap-1.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-rose-400/80"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-champagne-400/90"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400/80"></span>
+              </div>
+              <span class="font-mono text-[11px] text-baby-300/80">security_profile.json</span>
+            </div>
+
+            <!-- Quick Executive Metrics -->
+            <div class="space-y-3.5 font-mono text-xs">
+              <div class="p-3 rounded-xl bg-navy-950/70 border border-baby-300/10">
+                <div class="text-slate-400 text-[11px]">CURRENT_FOCUS</div>
+                <div class="text-baby-300 font-semibold mt-0.5">AI Security • Cloud IAM • VAPT • Full-Stack</div>
+              </div>
+
+              <div class="grid grid-cols-2 gap-3">
+                <div class="p-3 rounded-xl bg-navy-950/70 border border-champagne-500/20">
+                  <div class="text-champagne-400 font-display text-xl font-extrabold">5+</div>
+                  <div class="text-slate-300 text-[11px] mt-0.5">Security &amp; ML Systems</div>
+                </div>
+                <div class="p-3 rounded-xl bg-navy-950/70 border border-baby-300/20">
+                  <div class="text-baby-300 font-display text-xl font-extrabold">10+</div>
+                  <div class="text-slate-300 text-[11px] mt-0.5">Attack Surfaces Audited</div>
+                </div>
+              </div>
+
+              <div class="p-3 rounded-xl bg-navy-950/70 border border-baby-300/10 space-y-1.5">
+                <div class="flex items-center justify-between">
+                  <span class="text-slate-400">INDUSTRY</span>
+                  <span class="text-pearl">Computer &amp; Network Security</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="text-slate-400">GRADUATION</span>
+                  <span class="text-champagne-300">May 2028 (B.Tech IT)</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <span class="text-slate-400">TARGET_ROLE</span>
+                  <span class="text-emerald-300">Summer 2027 Intern</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. CORE COMPETENCIES / TECH STACK GRID -->
+    <section id="competencies" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-baby-300/10">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
+        <div>
+          <span class="font-mono text-xs uppercase tracking-widest text-champagne-400">01 // Technical Arsenal</span>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-pearl mt-1">Core Competencies &amp; Stack</h2>
+        </div>
+        <p class="text-sm text-slate-400 max-w-md">
+          Bridging offensive &amp; defensive security operations with scalable cloud architecture and modern full-stack engineering.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Pillar 1: Cybersecurity & VAPT -->
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-baby-300/10 border border-baby-300/30 flex items-center justify-center text-baby-300 mb-5">
+              <i data-lucide="shield-alert" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-display text-lg font-bold text-pearl mb-2">Cybersecurity &amp; VAPT</h3>
+            <p class="text-xs text-slate-300 leading-relaxed mb-5">
+              Hands-on vulnerability discovery, packet inspection, SIEM log correlation, and OWASP Top 10 web remediation workflows.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-lg bg-navy-950/80 border border-baby-300/25 font-mono text-xs text-baby-300">Network Security</span>
+            <span class="px-2.5 py-1 rounded-lg bg-navy-950/80 border border-baby-300/25 font-mono text-xs text-baby-300">Vulnerability Assessment</span>
+            <span class="px-2.5 py-1 rounded-lg bg-navy-950/80 border border-baby-300/25 font-mono text-xs text-baby-300">Penetration Testing</span>
+            <span class="px-2.5 py-1 rounded-lg bg-navy-950/80 border border-champagne-500/30 font-mono text-xs text-champagne-300">OWASP Top 10</span>
+            <span class="px-2.5 py-1 rounded-lg bg-navy-950/80 border border-baby-300/20 font-mono text-xs text-slate-200">Splunk SIEM</span>
+            <span class="px-2.5 py-1 rounded-lg bg-navy-950/80 border border-baby-300/20 font-mono text-xs text-slate-200">Wireshark</span>
+            <span class="px-2.5 py-1 rounded-lg bg-navy-950/80 border border-baby-300/20 font-mono text-xs text-slate-200">Nmap</span>
+            <span class="px-2.5 py-1 rounded-lg bg-navy-950/80 border border-baby-300/20 font-mono text-xs text-slate-200">Kali Linux</span>
+          </div>
+        </div>
+
+        <!-- Pillar 2: Cloud & IAM Security -->
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between border-champagne-500/25">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-champagne-500/15 border border-champagne-500/40 flex items-center justify-center text-champagne-400 mb-5">
+              <i data-lucide="cloud-cog" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-display text-lg font-bold text-pearl mb-2">Cloud &amp; IAM Security</h3>
+            <p class="text-xs text-slate-300 leading-relaxed mb-5">
+              Hardening cloud environments through granular Identity &amp; Access Management, RBAC, and zero-trust least-privilege policies.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-lg bg-navy-950/80 border border-champagne-500/35 font-mono text-xs text-champagne-300">AWS Cloud Infrastructure</span>
+            <span class="px-2.5 py-1 rounded-lg bg-navy-950/80 border border-champagne-500/35 font-mono text-xs text-champagne-300">Identity &amp; Access Management (IAM)</span>
+            <span class="px-2.5 py-1 rounded-lg bg-navy-950/80 border border-baby-300/25 font-mono text-xs text-baby-300">Least-Privilege Policy</span>
+            <span class="px-2.5 py-1 rounded-lg bg-navy-950/80 border border-baby-300/20 font-mono text-xs text-slate-200">RBAC Architecture</span>
+            <span class="px-2.5 py-1 rounded-lg bg-navy-950/80 border border-baby-300/20 font-mono text-xs text-slate-200">Credential Hygiene</span>
+          </div>
+        </div>
+
+        <!-- Pillar 3: AI & Full-Stack Engineering -->
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-baby-300/10 border border-baby-300/30 flex items-center justify-center text-baby-300 mb-5">
+              <i data-lucide="cpu" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-display text-lg font-bold text-pearl mb-2">AI &amp; Full-Stack Engineering</h3>
+            <p class="text-xs text-slate-300 leading-relaxed mb-5">
+              Engineering intelligent threat-detection ML pipelines and responsive, secure full-stack web applications from database to UI.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-lg bg-navy-950/80 border border-baby-300/25 font-mono text-xs text-baby-300">Python</span>
+            <span class="px-2.5 py-1 rounded-lg bg-navy-950/80 border border-champagne-500/30 font-mono text-xs text-champagne-300">Machine Learning &amp; NLP</span>
+            <span class="px-2.5 py-1 rounded-lg bg-navy-950/80 border border-baby-300/25 font-mono text-xs text-baby-300">React / Next.js</span>
+            <span class="px-2.5 py-1 rounded-lg bg-navy-950/80 border border-baby-300/20 font-mono text-xs text-slate-200">Vite</span>
+            <span class="px-2.5 py-1 rounded-lg bg-navy-950/80 border border-baby-300/20 font-mono text-xs text-slate-200">Tailwind CSS</span>
+            <span class="px-2.5 py-1 rounded-lg bg-navy-950/80 border border-baby-300/20 font-mono text-xs text-slate-200">Node.js &amp; Express</span>
+            <span class="px-2.5 py-1 rounded-lg bg-navy-950/80 border border-baby-300/20 font-mono text-xs text-slate-200">PostgreSQL &amp; SQLite</span>
+            <span class="px-2.5 py-1 rounded-lg bg-navy-950/80 border border-baby-300/20 font-mono text-xs text-slate-200">Git</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EXPERIENCE TIMELINE -->
+    <section id="experience" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-baby-300/10">
+      <div class="mb-10">
+        <span class="font-mono text-xs uppercase tracking-widest text-champagne-400">02 // Industry Experience</span>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-pearl mt-1">Professional Experience</h2>
+      </div>
+
+      <div class="relative pl-6 sm:pl-8 border-l-2 border-champagne-500/40 space-y-8">
+        <!-- Timeline Node -->
+        <div class="relative glass-card rounded-2xl p-6 sm:p-8 border-champagne-500/30">
+          <!-- Glowing Node Dot -->
+          <span class="absolute -left-[33px] sm:-left-[41px] top-8 w-4 h-4 rounded-full bg-champagne-400 ring-4 ring-navy-900 shadow-gold-glow"></span>
+
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 pb-5 mb-5 border-b border-baby-300/15">
+            <div>
+              <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-md bg-champagne-500/15 border border-champagne-500/30 font-mono text-[11px] text-champagne-300 mb-2">
+                OFFICIAL INTERNSHIP
+              </div>
+              <h3 class="font-display text-xl sm:text-2xl font-bold text-pearl">Cybersecurity Intern</h3>
+              <p class="text-baby-300 font-semibold text-base mt-0.5">Thiranex</p>
+            </div>
+            <div class="flex flex-col md:items-end gap-1 font-mono text-xs">
+              <span class="px-3 py-1.5 rounded-xl bg-navy-950/80 border border-baby-300/20 text-pearl">
+                June 2026 – July 2026
+              </span>
+              <span class="text-slate-400">4 Core Security Tools + 20-Page OWASP Audit</span>
+            </div>
+          </div>
+
+          <!-- Key Achievements -->
+          <ul class="space-y-3.5 text-sm sm:text-[15px] text-slate-200 leading-relaxed">
+            <li class="flex items-start gap-3">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-champagne-400 shrink-0 mt-1"></i>
+              <span>Engineered a full-stack <strong class="text-pearl">Password Strength Analyzer</strong> (<span class="text-baby-300 font-mono text-xs">React, Vite, Tailwind CSS, Node.js, Express</span>) to evaluate credential entropy and detect weak password patterns in real time.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-champagne-400 shrink-0 mt-1"></i>
+              <span>Developed an automated <strong class="text-pearl">Vulnerability Scanner</strong> (<span class="text-baby-300 font-mono text-xs">Python, Nmap, Wireshark</span>) identifying <strong class="text-champagne-300">10+ potential network and web attack surfaces</strong> aligned with OWASP Top 10 principles.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-champagne-400 shrink-0 mt-1"></i>
+              <span>Built an ML-based <strong class="text-pearl">Phishing Email Detection Model</strong> in <span class="text-baby-300 font-mono text-xs">Python</span> to classify malicious payloads, spoofed sender headers, and social engineering indicators.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-champagne-400 shrink-0 mt-1"></i>
+              <span>Architected a <strong class="text-pearl">Secure Login System</strong> featuring salted password hashing, Role-Based Access Control (RBAC), and least-privilege IAM policies.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-champagne-400 shrink-0 mt-1"></i>
+              <span>Analyzed simulated security incidents in <strong class="text-pearl">Splunk SIEM</strong> and compiled a comprehensive <strong class="text-champagne-300">20-page OWASP vulnerability assessment and remediation report</strong>.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FEATURED PROJECTS SHOWCASE -->
+    <section id="projects" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-baby-300/10">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-6">
+        <div>
+          <span class="font-mono text-xs uppercase tracking-widest text-champagne-400">03 // Proof of Work</span>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-pearl mt-1">Featured Security &amp; Engineering Projects</h2>
+          <p class="text-sm text-slate-400 mt-1">Click any project card to inspect system architecture, security controls, and interactive demos.</p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="flex flex-wrap gap-2" role="tablist" aria-label="Project Categories">
+          <button onclick="filterProjects('all')" data-filter="all" class="filter-btn active px-4 py-2 rounded-xl text-xs font-semibold bg-champagne-500 text-navy-950 transition">
+            All Projects (5)
+          </button>
+          <button onclick="filterProjects('cybersecurity')" data-filter="cybersecurity" class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-navy-800/90 text-slate-300 border border-baby-300/20 hover:border-baby-300/50 transition">
+            Cybersecurity
+          </button>
+          <button onclick="filterProjects('ai-ml')" data-filter="ai-ml" class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-navy-800/90 text-slate-300 border border-baby-300/20 hover:border-baby-300/50 transition">
+            AI &amp; ML
+          </button>
+          <button onclick="filterProjects('fullstack')" data-filter="fullstack" class="filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-navy-800/90 text-slate-300 border border-baby-300/20 hover:border-baby-300/50 transition">
+            Full-Stack
+          </button>
+        </div>
+      </div>
+
+      <!-- Projects Grid -->
+      <div id="projectsGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Cards dynamically populated & hydrated via JS -->
+      </div>
+    </section>
+
+    <!-- 5. EDUCATION & CERTIFICATIONS -->
+    <section id="credentials" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-baby-300/10">
+      <div class="mb-10">
+        <span class="font-mono text-xs uppercase tracking-widest text-champagne-400">04 // Academic &amp; Verified Credentials</span>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-pearl mt-1">Education &amp; Certifications</h2>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-6">
+        <!-- Education Card (Left 5 Cols) -->
+        <div class="lg:col-span-5 glass-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between border-baby-300/25">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="w-11 h-11 rounded-xl bg-baby-300/10 border border-baby-300/30 flex items-center justify-center text-baby-300">
+                <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+              </div>
+              <span class="font-mono text-xs px-3 py-1 rounded-full bg-navy-950/80 border border-champagne-500/30 text-champagne-300">
+                Sept 2024 – May 2028
+              </span>
+            </div>
+
+            <h3 class="font-display text-xl font-bold text-pearl">Bachelor of Technology (B.Tech)</h3>
+            <p class="text-baby-300 font-semibold text-sm mt-1">Information Technology</p>
+            <p class="text-slate-300 text-sm mt-1">St. Peter's Engineering College</p>
+
+            <div class="mt-6 pt-5 border-t border-baby-300/15">
+              <h4 class="font-mono text-xs uppercase tracking-wider text-champagne-400 mb-3">Relevant Coursework</h4>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 rounded-lg bg-navy-950/70 border border-baby-300/15 text-xs text-slate-200">Data Communication &amp; Computer Networks</span>
+                <span class="px-2.5 py-1 rounded-lg bg-navy-950/70 border border-baby-300/15 text-xs text-slate-200">Operating Systems</span>
+                <span class="px-2.5 py-1 rounded-lg bg-navy-950/70 border border-baby-300/15 text-xs text-slate-200">Database Management Systems</span>
+                <span class="px-2.5 py-1 rounded-lg bg-navy-950/70 border border-baby-300/15 text-xs text-slate-200">Data Structures &amp; Algorithms</span>
+                <span class="px-2.5 py-1 rounded-lg bg-navy-950/70 border border-baby-300/15 text-xs text-slate-200">Microprocessors</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-baby-300/10 flex items-center justify-between text-xs font-mono text-slate-400">
+            <span>STATUS: PRE-FINAL YEAR</span>
+            <span class="text-emerald-300">SUMMER 2027 READY</span>
+          </div>
+        </div>
+
+        <!-- Certifications List (Right 7 Cols) -->
+        <div class="lg:col-span-7 space-y-4">
+          <!-- Cert 1: Forage -->
+          <div class="glass-card rounded-2xl p-5 sm:p-6 border-champagne-500/30">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-champagne-500/15 border border-champagne-500/40 flex items-center justify-center text-champagne-400 shrink-0 mt-0.5">
+                  <i data-lucide="award" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h3 class="font-display font-bold text-base sm:text-lg text-pearl">Using AI in the Workplace Job Simulation</h3>
+                  <p class="text-sm text-baby-300 font-medium">Forage Academy</p>
+                  <p class="font-mono text-[11px] text-slate-400 mt-1">
+                    Credential ID: <span class="text-champagne-300 select-all">6a3c0e8dc128dc91466feb08</span>
+                  </p>
+                </div>
+              </div>
+              <span class="font-mono text-xs px-3 py-1 rounded-lg bg-navy-950/80 border border-champagne-500/25 text-champagne-300 self-start sm:self-center">
+                Dec 2026
+              </span>
+            </div>
+          </div>
+
+          <!-- Cert 2: Thiranex -->
+          <div class="glass-card rounded-2xl p-5 sm:p-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-baby-300/10 border border-baby-300/30 flex items-center justify-center text-baby-300 shrink-0 mt-0.5">
+                  <i data-lucide="shield" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h3 class="font-display font-bold text-base sm:text-lg text-pearl">Cybersecurity Internship Certification</h3>
+                  <p class="text-sm text-baby-300 font-medium">Thiranex</p>
+                  <p class="text-xs text-slate-400 mt-1">
+                    VAPT Workflows, Splunk SIEM Log Triage, OWASP Top 10 &amp; Security Tool Engineering
+                  </p>
+                </div>
+              </div>
+              <span class="font-mono text-xs px-3 py-1 rounded-lg bg-navy-950/80 border border-baby-300/25 text-baby-300 self-start sm:self-center">
+                2026
+              </span>
+            </div>
+          </div>
+
+          <!-- Cert 3: NPTEL & Google Skills -->
+          <div class="glass-card rounded-2xl p-5 sm:p-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-baby-300/10 border border-baby-300/30 flex items-center justify-center text-baby-300 shrink-0 mt-0.5">
+                  <i data-lucide="cloud" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h3 class="font-display font-bold text-base sm:text-lg text-pearl">Cloud Computing &amp; Cyber Security Certifications</h3>
+                  <p class="text-sm text-baby-300 font-medium">NPTEL / SWAYAM &amp; Google Skills</p>
+                  <p class="text-xs text-slate-400 mt-1">
+                    Cloud Architecture, Distributed Systems Security &amp; Foundational Cyber Defense
+                  </p>
+                </div>
+              </div>
+              <span class="font-mono text-xs px-3 py-1 rounded-lg bg-navy-950/80 border border-baby-300/25 text-baby-300 self-start sm:self-center">
+                2026
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT / RECRUITER CONNECT SECTION -->
+    <section id="contact" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-baby-300/10">
+      <div class="glass-card rounded-3xl p-7 sm:p-10 lg:p-12 border-champagne-500/35 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-72 h-72 bg-champagne-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-72 h-72 bg-baby-300/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-center relative z-10">
+          <!-- Left Pitch -->
+          <div class="lg:col-span-7 space-y-5">
+            <span class="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-champagne-400">
+              <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+              05 // Recruiter &amp; Hiring Connect
+            </span>
+            <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-pearl leading-tight">
+              Seeking <span class="text-gradient-gold">Summer 2027 Internships</span> in Security &amp; Software Engineering
+            </h2>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+              Looking for an intern who can audit OWASP vulnerabilities, build ML threat-detection models, and ship full-stack security tools? Let's connect directly on LinkedIn or inspect my repositories on GitHub.
+            </p>
+
+            <!-- Direct Action Links -->
+            <div class="flex flex-wrap gap-3 pt-2">
+              <a href="https://www.linkedin.com/in/feba-j-allwin/" target="_blank" rel="noopener noreferrer"
+                 class="btn-champagne inline-flex items-center gap-2 px-5 py-3 rounded-xl font-display font-bold text-sm">
+                <i data-lucide="linkedin" class="w-4 h-4"></i>
+                <span>Message on LinkedIn</span>
+              </a>
+
+              <a href="https://github.com/febajallwin-arch" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-navy-950/80 border border-baby-300/30 text-pearl hover:border-baby-300 font-semibold text-sm transition">
+                <i data-lucide="github" class="w-4 h-4 text-baby-300"></i>
+                <span>github.com/febajallwin-arch</span>
+              </a>
+
+              <button onclick="copyProfileSummary()"
+                 class="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-navy-950/80 border border-champagne-500/35 text-champagne-300 hover:bg-navy-800 font-mono text-xs transition">
+                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                <span>Copy Contact Card</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Quick Recruiter Note Generator -->
+          <div class="lg:col-span-5 bg-navy-950/80 border border-baby-300/20 rounded-2xl p-6 space-y-4">
+            <div class="flex items-center justify-between">
+              <h3 class="font-display font-bold text-base text-pearl">Quick Recruiter Inquiry</h3>
+              <span class="font-mono text-[11px] text-emerald-300">● Active</span>
+            </div>
+
+            <div>
+              <label for="recruiterRole" class="block font-mono text-[11px] text-slate-400 mb-1.5">TARGET INTERNSHIP TRACK</label>
+              <select id="recruiterRole" class="w-full px-3.5 py-2.5 rounded-xl bg-navy-900 border border-baby-300/25 text-xs sm:text-sm text-pearl focus:outline-none focus:border-champagne-400">
+                <option value="Cybersecurity / VAPT Intern (Summer 2027)">Cybersecurity / VAPT Intern (Summer 2027)</option>
+                <option value="Cloud & IAM Security Intern (Summer 2027)">Cloud &amp; IAM Security Intern (Summer 2027)</option>
+                <option value="AI Security / ML Engineer Intern (Summer 2027)">AI Security / ML Engineer Intern (Summer 2027)</option>
+                <option value="Full-Stack Software Engineer Intern (Summer 2027)">Full-Stack Software Engineer Intern (Summer 2027)</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="recruiterNote" class="block font-mono text-[11px] text-slate-400 mb-1.5">OPTIONAL NOTE / COMPANY</label>
+              <textarea id="recruiterNote" rows="2" placeholder="Hi Feba, we'd love to discuss a Summer 2027 internship opportunity..."
+                class="w-full px-3.5 py-2.5 rounded-xl bg-navy-900 border border-baby-300/25 text-xs sm:text-sm text-pearl placeholder-slate-500 focus:outline-none focus:border-champagne-400"></textarea>
+            </div>
+
+            <button onclick="prepareOutreachMessage()" class="w-full py-3 rounded-xl bg-baby-300/15 border border-baby-300/40 text-baby-300 hover:bg-baby-300/25 font-display font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2">
+              <i data-lucide="send" class="w-4 h-4"></i>
+              <span>Copy Outreach Note &amp; Open LinkedIn</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-baby-300/10 py-8 mt-8 bg-navy-950/60">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+      <div class="flex items-center gap-2">
+        <span class="font-display font-bold text-pearl">Feba J Allwin</span>
+        <span>•</span>
+        <span>AI, Cloud Security &amp; Software Engineering</span>
+      </div>
+      <div class="font-mono text-[11px] text-slate-400">
+        Built with Midnight Navy &amp; Champagne Gold Precision • 2026
+      </div>
+    </div>
+  </footer>
+
+  <!-- PROJECT ARCHITECTURE & LIVE DEMO MODAL -->
+  <div id="projectModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-navy-950/85 backdrop-blur-md">
+    <div class="glass-card border-champagne-500/40 rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 relative shadow-2xl">
+      <button onclick="closeProjectModal()" aria-label="Close Modal" class="absolute top-5 right-5 p-2 rounded-xl bg-navy-950/80 border border-baby-300/20 text-slate-300 hover:text-champagne-400 transition">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      <div id="projectModalBody"></div>
+    </div>
+  </div>
+
+  <!-- EXECUTIVE RESUME BRIEF MODAL -->
+  <div id="resumeModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-navy-950/85 backdrop-blur-md">
+    <div class="glass-card border-champagne-500/40 rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 relative shadow-2xl">
+      <button onclick="closeResumeModal()" aria-label="Close Summary Modal" class="absolute top-5 right-5 p-2 rounded-xl bg-navy-950/80 border border-baby-300/20 text-slate-300 hover:text-champagne-400 transition">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <div class="space-y-5">
+        <div>
+          <span class="font-mono text-xs uppercase tracking-widest text-champagne-400">Recruiter Brief</span>
+          <h3 class="font-display text-2xl font-bold text-pearl mt-1">Feba J Allwin — Executive Summary</h3>
+          <p class="text-xs text-baby-300 font-mono mt-1">B.Tech IT (2024–2028) • St. Peter's Engineering College • Summer 2027 Candidate</p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-navy-950/80 border border-baby-300/20 text-xs sm:text-sm text-slate-200 space-y-2.5 leading-relaxed">
+          <p><strong class="text-champagne-300">Profile:</strong> Pre-final year B.Tech Information Technology student specializing in Cybersecurity (VAPT, OWASP Top 10, Splunk SIEM), Cloud Security (AWS IAM), AI/ML Threat Detection, and Full-Stack Development.</p>
+          <p><strong class="text-champagne-300">Experience:</strong> Cybersecurity Intern at Thiranex (June 2026 – July 2026) — engineered 4 security tools, triaged SIEM incidents, and authored a 20-page OWASP vulnerability remediation report.</p>
+          <p><strong class="text-champagne-300">Key Projects:</strong> Password Strength Analyzer, Automated Vulnerability Scanner, Phishing Email Detection Model, Secure Login &amp; RBAC System, and Real-Time Multi-Threaded Network Sniffer.</p>
+        </div>
+
+        <div class="flex flex-wrap gap-3 pt-2">
+          <button onclick="copyProfileSummary()" class="btn-champagne inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-display font-bold text-xs sm:text-sm">
+            <i data-lucide="copy" class="w-4 h-4"></i>
+            <span>Copy Full Recruiter Brief</span>
+          </button>
+          <a href="https://www.linkedin.com/in/feba-j-allwin/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-navy-800 border border-baby-300/30 text-baby-300 font-semibold text-xs sm:text-sm hover:border-baby-300 transition">
+            <span>Open LinkedIn Profile</span>
+            <i data-lucide="external-link" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-xl bg-navy-950 border border-champagne-400 text-pearl text-xs sm:text-sm font-medium shadow-gold-glow">
+    <i data-lucide="check-circle" class="w-4 h-4 text-champagne-400 shrink-0"></i>
+    <span id="toastMessage">Copied to clipboard!</span>
+  </div>
+
+  <!-- Interactive Portfolio Logic -->
+  <script>
+    // Structured Project Data (100% Verified to Feba J Allwin)
+    const projectsData = [
+      {
+        id: 'password-analyzer',
+        title: 'Password Strength Analyzer',
+        categories: ['cybersecurity', 'fullstack'],
+        badge: 'Full-Stack & Security',
+        association: 'Associated with Thiranex Internship',
+        icon: 'key-round',
+        shortDesc: 'Full-stack web app evaluating credential entropy, weak patterns, and password hygiene in real time.',
+        stack: ['React', 'Vite', 'Tailwind CSS', 'Node.js', 'Express.js'],
+        architecture: [
+          'Frontend built with React, Vite, and Tailwind CSS providing instant visual entropy feedback and actionable hardening tips.',
+          'RESTful Node.js & Express backend implementing Shannon entropy calculation, dictionary/pattern checks, and brute-force crack-time estimation.',
+          'Zero-storage privacy design ensuring candidate credentials are evaluated in-memory without plaintext persistence.'
+        ],
+        impact: 'Enforces strong credential hygiene aligned with NIST SP 800-63B authentication guidelines.',
+        hasEntropyDemo: true
+      },
+      {
+        id: 'vuln-scanner',
+        title: 'Automated Vulnerability Scanner',
+        categories: ['cybersecurity'],
+        badge: 'Cybersecurity • VAPT',
+        association: 'Associated with Thiranex Internship',
+        icon: 'radar',
+        shortDesc: 'Python-based vulnerability assessment utility integrating Nmap and Wireshark workflows to detect open ports & OWASP Top 10 flaws.',
+        stack: ['Python', 'Nmap', 'Wireshark', 'OWASP Top 10'],
+        architecture: [
+          'Automates host discovery, TCP/UDP port enumeration, and service banner grabbing via Python-Nmap orchestration.',
+          'Integrates packet inspection diagnostics with Wireshark PCAP workflows to flag unencrypted protocols and anomalous traffic.',
+          'Maps findings against OWASP Top 10 categories to generate structured remediation summaries.'
+        ],
+        impact: 'Identified and documented 10+ potential network and web attack surfaces across simulated enterprise targets.',
+        hasEntropyDemo: false
+      },
+      {
+        id: 'phishing-detector',
+        title: 'Phishing Email Detection Model',
+        categories: ['ai-ml', 'cybersecurity'],
+        badge: 'AI & ML Security',
+        association: 'Associated with Thiranex Internship',
+        icon: 'mail-warning',
+        shortDesc: 'Machine Learning classification pipeline in Python detecting phishing links, spoofed headers, and social engineering cues.',
+        stack: ['Python', 'Machine Learning', 'NLP', 'Scikit-Learn'],
+        architecture: [
+          'Extracts lexical URL anomalies, domain spoofing indicators, and urgency-driven NLP token patterns from email payloads.',
+          'Supervised ML classification pipeline trained to distinguish legitimate enterprise correspondence from spear-phishing lures.',
+          'Outputs confidence scores and explainable risk flags for SOC analyst triage.'
+        ],
+        impact: 'Achieved high classification accuracy on malicious email payloads and social engineering indicators.',
+        hasEntropyDemo: false
+      },
+      {
+        id: 'secure-login',
+        title: 'Secure Login & Access Control System',
+        categories: ['cybersecurity', 'fullstack'],
+        badge: 'IAM & AppSec',
+        association: 'Associated with Thiranex Internship',
+        icon: 'lock',
+        shortDesc: 'Authentication module implementing salted password hashing, brute-force rate limiting, and least-privilege RBAC.',
+        stack: ['Node.js', 'RBAC', 'IAM Policies', 'Cryptography'],
+        architecture: [
+          'Implements cryptographic salted password hashing (bcrypt/Argon2 patterns) to neutralize rainbow-table and credential-stuffing attacks.',
+          'Enforces adaptive rate limiting and account lockout thresholds against automated brute-force attempts.',
+          'Granular Role-Based Access Control (RBAC) enforcing strict least-privilege authorization across protected routes.'
+        ],
+        impact: 'Mitigates broken access control and authentication vulnerabilities (OWASP A01 & A07).',
+        hasEntropyDemo: false
+      },
+      {
+        id: 'network-sniffer',
+        title: 'Real-Time Network Sniffer & Traffic Analyzer',
+        categories: ['cybersecurity'],
+        badge: 'Network Telemetry',
+        association: 'Standalone Portfolio Project',
+        icon: 'activity',
+        shortDesc: 'Multi-threaded Python packet sniffer with a dark-themed live analytics dashboard, SQLite logging, and CSV/JSON reporting.',
+        stack: ['Python', 'Scapy', 'Socket Programming', 'Tkinter', 'Matplotlib', 'SQLite'],
+        architecture: [
+          'Multi-threaded packet capture engine built on Scapy and raw Socket Programming to prevent UI blocking under high traffic.',
+          'Interactive dark-themed Tkinter & Matplotlib dashboard visualizing live protocol distribution (TCP, UDP, ICMP, DNS).',
+          'Persistent SQLite packet store with one-click structured CSV and JSON forensic export.'
+        ],
+        impact: 'Delivers real-time packet inspection and automated forensic reporting in a production-style desktop interface.',
+        hasEntropyDemo: false
+      }
+    ];
+
+    // Render Project Cards
+    function renderProjects(filter = 'all') {
+      const grid = document.getElementById('projectsGrid');
+      const filtered = filter === 'all'
+        ? projectsData
+        : projectsData.filter(p => p.categories.includes(filter));
+
+      grid.innerHTML = filtered.map(project => `
+        <article onclick="openProjectModal('${project.id}')"
+          class="glass-card rounded-2xl p-6 flex flex-col justify-between cursor-pointer group">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <div class="w-10 h-10 rounded-xl bg-navy-950/90 border border-champagne-500/35 flex items-center justify-center text-champagne-400 group-hover:text-baby-300 group-hover:border-baby-300/50 transition">
+                <i data-lucide="${project.icon}" class="w-5 h-5"></i>
+              </div>
+              <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-baby-300/10 border border-baby-300/25 text-baby-300">
+                ${project.badge}
+              </span>
+            </div>
+
+            <div class="font-mono text-[11px] text-champagne-300/90 mb-1.5">
+              ${project.association}
+            </div>
+
+            <h3 class="font-display text-lg font-bold text-pearl group-hover:text-champagne-300 transition">
+              ${project.title}
+            </h3>
+
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mt-2.5 mb-5">
+              ${project.shortDesc}
+            </p>
+          </div>
+
+          <div>
+            <div class="flex flex-wrap gap-1.5 mb-4">
+              ${project.stack.map(tech => `
+                <span class="px-2 py-0.5 rounded-md bg-navy-950/80 border border-baby-300/15 font-mono text-[11px] text-slate-300">
+                  ${tech}
+                </span>
+              `).join('')}
+            </div>
+
+            <div class="pt-3 border-t border-baby-300/10 flex items-center justify-between text-xs font-semibold text-baby-300 group-hover:text-champagne-300 transition">
+              <span>${project.hasEntropyDemo ? 'Inspect Architecture + Live Demo' : 'Inspect Architecture'}</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 transform group-hover:translate-x-1 transition"></i>
+            </div>
+          </div>
+        </article>
+      `).join('');
+
+      lucide.createIcons();
+    }
+
+    // Category Filter Logic
+    function filterProjects(category) {
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        if (btn.dataset.filter === category) {
+          btn.className = 'filter-btn active px-4 py-2 rounded-xl text-xs font-semibold bg-champagne-500 text-navy-950 transition';
+        } else {
+          btn.className = 'filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-navy-800/90 text-slate-300 border border-baby-300/20 hover:border-baby-300/50 transition';
+        }
+      });
+      renderProjects(category);
+    }
+
+    // Open Project Modal
+    function openProjectModal(projectId) {
+      const project = projectsData.find(p => p.id === projectId);
+      if (!project) return;
+
+      const demoHtml = project.hasEntropyDemo ? `
+        <div class="mt-6 p-4 sm:p-5 rounded-2xl bg-navy-950/90 border border-champagne-500/35 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="font-mono text-xs font-semibold text-champagne-300 flex items-center gap-1.5">
+              <i data-lucide="terminal" class="w-3.5 h-3.5"></i>
+              INTERACTIVE LIVE ENTROPY SANDBOX
+            </span>
+            <span class="font-mono text-[10px] text-slate-400">Client-Side Only</span>
+          </div>
+          <input id="entropyInput" type="text" oninput="evaluatePasswordEntropy(this.value)"
+            placeholder="Type a sample password to test entropy & pattern detection..."
+            class="w-full px-3.5 py-2.5 rounded-xl bg-navy-900 border border-baby-300/30 font-mono text-xs text-pearl placeholder-slate-500 focus:outline-none focus:border-champagne-400" />
+          <div class="w-full h-2 rounded-full bg-navy-800 overflow-hidden">
+            <div id="entropyBar" class="h-full w-0 bg-rose-400 transition-all duration-300"></div>
+          </div>
+          <div class="flex items-center justify-between font-mono text-xs">
+            <span id="entropyScore" class="text-slate-300">Entropy: 0 bits</span>
+            <span id="entropyVerdict" class="text-slate-400">Awaiting input</span>
+          </div>
+        </div>
+      ` : '';
+
+      const modalBody = document.getElementById('projectModalBody');
+      modalBody.innerHTML = `
+        <div class="space-y-5">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-baby-300/10 border border-baby-300/30 font-mono text-xs text-baby-300 mb-2">
+              ${project.badge} • ${project.association}
+            </div>
+            <h3 class="font-display text-2xl font-bold text-pearl">${project.title}</h3>
+            <p class="text-sm text-slate-300 mt-2 leading-relaxed">${project.shortDesc}</p>
+          </div>
+
+          <div class="space-y-2.5">
+            <h4 class="font-mono text-xs uppercase tracking-wider text-champagne-400">System Architecture &amp; Security Controls</h4>
+            <ul class="space-y-2 text-xs sm:text-sm text-slate-200 leading-relaxed">
+              ${project.architecture.map(item => `
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="shield-check" class="w-4 h-4 text-baby-300 shrink-0 mt-0.5"></i>
+                  <span>${item}</span>
+                </li>
+              `).join('')}
+            </ul>
+          </div>
+
+          <div class="p-3.5 rounded-xl bg-champagne-500/10 border border-champagne-500/30 text-xs sm:text-sm text-champagne-200">
+            <strong class="text-champagne-400">Security Impact:</strong> ${project.impact}
+          </div>
+
+          ${demoHtml}
+
+          <div class="pt-3 border-t border-baby-300/15 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap gap-1.5">
+              ${project.stack.map(t => `<span class="px-2.5 py-1 rounded-lg bg-navy-950 border border-baby-300/20 font-mono text-[11px] text-baby-300">${t}</span>`).join('')}
+            </div>
+            <a href="https://github.com/febajallwin-arch" target="_blank" rel="noopener noreferrer"
+              class="btn-champagne inline-flex items-center gap-2 px-4 py-2 rounded-xl font-display font-bold text-xs">
+              <i data-lucide="github" class="w-4 h-4"></i>
+              <span>View on GitHub</span>
+            </a>
+          </div>
+        </div>
+      `;
+
+      const modal = document.getElementById('projectModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      lucide.createIcons();
+    }
+
+    function closeProjectModal() {
+      const modal = document.getElementById('projectModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Live Entropy Tester inside Project 1 Modal
+    function evaluatePasswordEntropy(pwd) {
+      const bar = document.getElementById('entropyBar');
+      const scoreEl = document.getElementById('entropyScore');
+      const verdictEl = document.getElementById('entropyVerdict');
+      if (!bar || !scoreEl || !verdictEl) return;
+
+      if (!pwd) {
+        bar.style.width = '0%';
+        scoreEl.textContent = 'Entropy: 0 bits';
+        verdictEl.textContent = 'Awaiting input';
+        verdictEl.className = 'text-slate-400';
+        return;
+      }
+
+      let charset = 0;
+      if (/[a-z]/.test(pwd)) charset += 26;
+      if (/[A-Z]/.test(pwd)) charset += 26;
+      if (/[0-9]/.test(pwd)) charset += 10;
+      if (/[^A-Za-z0-9]/.test(pwd)) charset += 32;
+
+      const entropy = Math.round(pwd.length * Math.log2(charset || 1));
+      const pct = Math.min(100, Math.round((entropy / 90) * 100));
+      bar.style.width = pct + '%';
+      scoreEl.textContent = `Entropy: ${entropy} bits (${pwd.length} chars)`;
+
+      if (entropy < 40) {
+        bar.className = 'h-full bg-rose-400 transition-all duration-300';
+        verdictEl.textContent = 'Weak — Vulnerable to Brute Force';
+        verdictEl.className = 'text-rose-300 font-semibold';
+      } else if (entropy < 65) {
+        bar.className = 'h-full bg-champagne-400 transition-all duration-300';
+        verdictEl.textContent = 'Moderate — Add Symbols & Length';
+        verdictEl.className = 'text-champagne-300 font-semibold';
+      } else {
+        bar.className = 'h-full bg-emerald-400 transition-all duration-300';
+        verdictEl.textContent = 'Strong — Executive Grade';
+        verdictEl.className = 'text-emerald-300 font-semibold';
+      }
+    }
+
+    // Resume Summary Modal Controls
+    function openResumeModal() {
+      const modal = document.getElementById('resumeModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      lucide.createIcons();
+    }
+
+    function closeResumeModal() {
+      const modal = document.getElementById('resumeModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Mobile Nav Toggle
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('hidden');
+    }
+
+    // Clipboard Utility using document.execCommand('copy') for iFrame compatibility
+    function copyTextToClipboard(text, successMsg) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch (err) {
+        showToast('Unable to copy automatically.');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    function copyProfileSummary() {
+      const summary = `Feba J Allwin — Aspiring AI & Cloud Security Engineer | B.Tech IT (May 2028)
+Cybersecurity Intern @ Thiranex | VAPT, AWS Cloud IAM, Python, ML & Full-Stack Dev
+Seeking Summer 2027 Internships
+LinkedIn: https://www.linkedin.com/in/feba-j-allwin/
+GitHub: https://github.com/febajallwin-arch`;
+      copyTextToClipboard(summary, 'Recruiter contact card copied to clipboard!');
+    }
+
+    function prepareOutreachMessage() {
+      const role = document.getElementById('recruiterRole').value;
+      const customNote = document.getElementById('recruiterNote').value.trim();
+      const message = customNote
+        ? `Hi Feba, regarding ${role}: ${customNote}`
+        : `Hi Feba, I came across your security & software engineering portfolio and would love to connect regarding a ${role} opportunity.`;
+
+      copyTextToClipboard(message, 'Outreach note copied! Opening LinkedIn...');
+      setTimeout(() => {
+        window.open('https://www.linkedin.com/in/feba-j-allwin/', '_blank', 'noopener,noreferrer');
+      }, 900);
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toastMessage');
+      toastMsg.textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3200);
+    }
+
+    // Close modals on Escape key or backdrop click
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeProjectModal();
+        closeResumeModal();
+      }
+    });
+
+    document.getElementById('projectModal').addEventListener('click', (e) => {
+      if (e.target.id === 'projectModal') closeProjectModal();
+    });
+
+    document.getElementById('resumeModal').addEventListener('click', (e) => {
+      if (e.target.id === 'resumeModal') closeResumeModal();
+    });
+
+    // Initialize Portfolio
+    document.addEventListener('DOMContentLoaded', () => {
+      renderProjects('all');
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
+
+
+
+
